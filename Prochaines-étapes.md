@@ -1,0 +1,4 @@
+- Faire la liste des toutes les personnes / organisations qu'on pourrait rencontrer (cf. acteurs de [[Hypothèses à valider]])
+- Les classer par proximité
+- Les appeler pour prendre un RDV (en présentiel ou téléphonique si présentiel pas pertientn) ; ou discuter directement quand c'est possible et pertinent
+- Bien faire des compte-rendus de chaque entretien / RDV en soulignant les hypothèses validées ou invalidées
