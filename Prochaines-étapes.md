@@ -7,17 +7,17 @@
 
 ## Documentation
 
-## À lister
+### À lister
 
 - Solutions logicielles existantes de qualification / évaluation
 - Autres dispositifs d’évaluation des compétences clés (autres que CléA)
 
-## Questions legislatives
+### Questions legislatives
 
 - Confirmer qu’en agence d’interim, il y aura des CEP
 - Qui d’autre gagne la compétence de CEP ?
 
-## À obtenir
+### À obtenir
 
 - Rapport sur le dispositif CLéA de 2016 ou 2017
 - Études sur la diversité des accompagnements en compétences clés si elles existent
