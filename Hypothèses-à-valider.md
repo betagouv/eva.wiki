@@ -7,6 +7,10 @@
 - Est-ce qu'il vous permet d'affiner votre connaissance des compétences du candidat ?
 - Est-ce qu'il serait mieux en numérique ?
 - Est-ce qu'il est trop long (durée entretien trop longue)
+- Est-ce que prototype numérique vous semble intéressant ?
+- Est-ce qu'il vous permet d'affiner votre connaissance des compétences du candidat ?
+- Est-ce qu'il serait mieux en papier ?
+- Est-ce qu'il vous semble assez simple et accessible ?
 
 ## RH
 
@@ -15,11 +19,18 @@
 # Personnes qui font l’évaluation Clea
 
 - Est-ce qu’une solution numérique poserait des problèmes ?
+
 - Est-ce que notre prototype papier vous semble intéressant ?
 - Est-ce qu'il est facile d'utilisation ?
 - Est-ce qu'il vous fait peur (examen) ?
 - Est-ce que c'est trop long ?
 - Est-ce qu'il serait mieux en numérique ?
+
+- Est-ce que notre prototype numérique vous semble intéressant ?
+- Est-ce qu'il est facile d'utilisation ?
+- Est-ce qu'il vous fait peur (examen) ?
+- Est-ce que c'est trop long ?
+- Est-ce qu'il serait mieux en papier ?
 
 ## En situation d’illettrisme
 
