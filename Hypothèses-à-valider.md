@@ -19,7 +19,6 @@
 # Personnes qui font l’évaluation Clea
 
 - Est-ce qu’une solution numérique poserait des problèmes ?
-
 - Est-ce que notre prototype papier vous semble intéressant ?
 - Est-ce qu'il est facile d'utilisation ?
 - Est-ce qu'il vous fait peur (examen) ?
