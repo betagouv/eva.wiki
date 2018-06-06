@@ -25,7 +25,6 @@
 - Est-ce qu'il vous fait peur (examen) ?
 - Est-ce que c'est trop long ?
 - Est-ce qu'il serait mieux en numérique ?
-
 - Est-ce que notre prototype numérique vous semble intéressant ?
 - Est-ce qu'il est facile d'utilisation ?
 - Est-ce qu'il vous fait peur (examen) ?
