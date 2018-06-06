@@ -4,7 +4,7 @@
 - Les classer par proximité
 - Les appeler pour prendre un RDV (en présentiel ou téléphonique si présentiel pas pertientn) ; ou discuter directement quand c'est possible et pertinent
 - Bien faire des compte-rendus de chaque entretien / RDV en soulignant les hypothèses validées ou invalidées
-- Finaliser une première version du prototype physique
+- Finaliser une première version du prototype physique / alléger
 
 ## Documentation
 
