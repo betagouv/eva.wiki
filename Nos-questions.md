@@ -1,0 +1,6 @@
+- Numérique ou pas ?
+- Supervision ou pas ?
+- Pendant entretien avec le prescripteur ou pas ?
+- À quel moment ça se passe ?
+- Compétences coeurs ou pas ?
+- Doit pré-valider une partie du CLéA ou pas ?
