@@ -3,5 +3,4 @@
 * Séquoia formation : catherine legrand / demande effectuée
 * Maryvonne Sorel 2014 Maître de conférence, université Paris V, département des sciences de l'éducation
 une grande référence / retraite ? mais semble toujours active lien avec valérie languet/ travaux
-
 * à venir les contacts Estelle Sauvat...
