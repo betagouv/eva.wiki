@@ -1,4 +1,4 @@
-## Sprint 1
+## Sprint 1 (jusqu'au 18 juin)
 
 Valider 4 hypothèses : 
 
