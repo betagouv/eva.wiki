@@ -71,3 +71,7 @@
 - Est-ce que la logique d’examen du CLéA est un frein à l’engagement ?
 - Est-ce que l’evaluation sommative de savoirs du CLéA est un frein à l’engagement ?
 - Est-ce que le peu de prise en compte des compétences transversales du CLéA est un frein à l’engagement ?
+
+# Experts pédagogiques
+
+- Juger sur la stratégie du candidat plus que sur son résultat final est-il une bonne idée ?
