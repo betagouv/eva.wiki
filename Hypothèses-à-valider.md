@@ -29,6 +29,7 @@
 - Est-ce qu'il vous fait peur (examen) ?
 - Est-ce que c'est trop long ?
 - Est-ce qu'il serait mieux en papier ?
+- Juger sur la stratégie du candidat plus que sur son résultat final est-il une bonne idée ?
 
 ## En situation d’illettrisme
 
