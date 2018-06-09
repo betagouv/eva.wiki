@@ -1,3 +1,7 @@
+**Apprendre à apprendre : vers un consensus à minima ?**
+**Pédagogie de la Médiation ?**
+
+
 * Cafoc / gréta : valérie Languet / demande effectuée / accord attente mail officiel + liste des autres experts
 * Cafoc / nantes : isabelle Danet message tel ...
 * Séquoia formation : catherine legrand / demande effectuée
