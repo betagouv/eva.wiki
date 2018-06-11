@@ -53,14 +53,15 @@
 - Les évaluations sont-elles saturées ?
 - Y-a-t’il un délai d’attente pour les évaluations
 - Quel est le délai d’instruction des dossiers ?
-- Que faites-vous des candidats illettrés ?
+- Recevez-vous des candidats illettrés ? Qu'en faites vous ?
 - Vers quels autres dispositifs sont redirigés les gens ?
 - Combien de temps prend l’évaluation des 4 compétences coeur ?
 - À quel point a-t-on besoin du résultat seul du candidat vs. de tout son processus de résolution ; ou encore d’une retranscription légère du processus ?
 - Quelle est votre approche de l'évaluation de la compétence "apprendre à apprendre"
 - Pouvez-vous nous donner les contacts de vos prescripteurs ? Et nous mettre en relation avec eux ?
 - Quelles solutions (logicielles ou non) d'évaluation utilisez-vous ?
-- 
+- Confirmez-vous qu'environ 20 % de vos candidats sont automatiquement admis ?
+- Pouvez-vous nous éclairer sur le profil de ces candidats automatiquement admins ? Pourquoi sont-ils là ?
 
 # Formateurs CQP
 
