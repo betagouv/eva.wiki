@@ -53,7 +53,7 @@
 - Les évaluations sont-elles saturées ?
 - Y-a-t’il un délai d’attente pour les évaluations
 - Quel est le délai d’instruction des dossiers ?
-- Recevez-vous des candidats illettrés ? Qu'en faites vous ?
+- Recevez-vous des candidats illettrés ? Qu'en faites vous ? Quels problèmes cela pose-t-il ?
 - Vers quels autres dispositifs sont redirigés les gens ?
 - Combien de temps prend l’évaluation des 4 compétences coeur ?
 - À quel point a-t-on besoin du résultat seul du candidat vs. de tout son processus de résolution ; ou encore d’une retranscription légère du processus ?
