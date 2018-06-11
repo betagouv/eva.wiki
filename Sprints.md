@@ -8,4 +8,4 @@ Valider 4 hypothèses :
 
 3) Quels sont aujourd'hui les outils utilisés par les prescripteurs et quel est leur impact ? (professionnels et éditeurs)
 
-4) Juger sur la stratégie du candidat plus que sur son résultat final est-il une bonne idée ? (formateurs, experts en pédagogie)
+4) Juger sur la stratégie du candidat autant que sur son résultat final est-il une bonne idée ? (formateurs, experts en pédagogie)
