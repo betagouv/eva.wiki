@@ -1,7 +1,7 @@
 # Prescripteurs
 
 - Pourquoi et comment fléchez-vous sur CLéA ?
-- Que faites-vous quand vous rencontrez une personne illettrée ? Vous la redirigez vers CLeA ? Vers autre chose ?
+- Que faites-vous quand vous rencontrez une personne illettrée ? Vous la redirigez vers CLéA ? Vers autre chose ?
 - Est-ce qu’une solution numérique poserait des problèmes ?
 - Est-ce que notre prototype papier vous semble intéressant ?
 - Est-ce qu'il vous permet d'affiner votre connaissance des compétences du candidat ?
@@ -49,14 +49,18 @@
 
 - D’où viennent vos candidats ?
 - Reçoivent-elles des dossiers peu qualitatifs car envoyés par des personnes non-accompagnées
-- Reçoivent-elles des dossiers peu qualitatifs enoyés par des prescripteurs classiques ?
+- Reçoivent-elles des dossiers peu qualitatifs envoyés par des prescripteurs classiques ?
 - Les évaluations sont-elles saturées ?
 - Y-a-t’il un délai d’attente pour les évaluations
 - Quel est le délai d’instruction des dossiers ?
 - Que faites-vous des candidats illettrés ?
 - Vers quels autres dispositifs sont redirigés les gens ?
 - Combien de temps prend l’évaluation des 4 compétences coeur ?
-- À quel point besoin a-t-on besoin du résultat seul du candidat vs. de tout son processus de résolution ; ou encore d’une retranscription légère du processus ?
+- À quel point a-t-on besoin du résultat seul du candidat vs. de tout son processus de résolution ; ou encore d’une retranscription légère du processus ?
+- Quelle est votre approche de l'évaluation de la compétence "apprendre à apprendre"
+- Pouvez-vous nous donner les contacts de vos prescripteurs ? Et nous mettre en relation avec eux ?
+- Quelles solutions (logicielles ou non) d'évaluation utilisez-vous ?
+- 
 
 # Formateurs CQP
 
