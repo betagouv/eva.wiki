@@ -1,3 +1,4 @@
+- [Découvrir les 7 savoirs de base](https://www.emploi-store.fr/portail/services/decouvrirLes7SavoirsDeBase)
 - [iFil](https://www.emploi-store.fr/portail/services/iFil)
   * Voir aussi [le site officiel](http://i-fil.fr/)
 - [Boite à outils](http://www.ipi-normandie.fr/observatoire/boite-%C3%A0-outils/plan-r%C3%A9gional-p%C3%B4le-emploi)
