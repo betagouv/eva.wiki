@@ -2,5 +2,5 @@
 - [Wiki](https://github.com/betagouv/competences-cles/wiki)
 - [Slack](https://startups-detat.slack.com/)
 - [Wunderlist](https://www.wunderlist.com/)
-- [Folk](https://competences-cles.folk.io/contacts/all)
+- [Pilat](https://www.pilat.co/competences-cles/)
 - [appear.in](https://appear.in/competences-cles)
