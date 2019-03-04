@@ -5,3 +5,7 @@
 - [Pilat](https://www.pilat.co/competences-cles/)
 - [appear.in](https://appear.in/competences-pro)
 - [Google Drive]()
+- Dépôts Git
+  - [Client](https://github.com/betagouv/competences-pro)
+  - [Serveur](https://github.com/betagouv/competences-pro-serveur)
+  - [Orchestrateur](https://github.com/betagouv/competences-pro-orchestrateur)
