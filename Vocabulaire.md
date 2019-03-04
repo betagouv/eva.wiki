@@ -1,0 +1,4 @@
+- **CEP** : Conseiller en Evolution Professionnelle
+- **CIBC** : Centre Interinstitutionnel de Bilan de Compétences
+- **OF** : Organisme de Formation
+- **PE** : Pole Emploi
