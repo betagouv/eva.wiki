@@ -1,6 +1,6 @@
 - **Clément** : 
 - **Étienne** : 
-- **François** : 
+- **François** : Lundi et Mercredi
 - **Gaëlle** : 
 - **Grégoire** : disponible tous les jours (mais ~2-3 jours par semaine de travail effectif)
 - **Hubert** : 
