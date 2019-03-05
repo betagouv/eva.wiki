@@ -4,7 +4,7 @@
 - **Gaëlle** : 
 - **Grégoire** : disponible tous les jours (mais ~2-3 jours par semaine de travail effectif)
 - **Hubert** : 
-- **Manu** :
+- **Manu** : lundi matin (et des fois lundi aprem), mardi aprem, mercredi matin (et des fois mercredi aprem), vendredi aprem
 - **Matthieu** : 
 - **Stéphane** : 
 - **Thibaut** : 
