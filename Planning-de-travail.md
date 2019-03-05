@@ -1,0 +1,10 @@
+- **Clément** : 
+- **Étienne** : 
+- **François** : 
+- **Gaëlle** : 
+- **Grégoire** : disponible tous les jours (mais ~2-3 jours par semaine de travail effectif)
+- **Hubert** : 
+- **Manu** :
+- **Matthieu** : 
+- **Stéphane** : 
+- **Thibaut** : 
