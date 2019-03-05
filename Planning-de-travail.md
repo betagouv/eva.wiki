@@ -1,7 +1,7 @@
 - **Clément** : 
 - **Étienne** : 
 - **François** : Lundi et Mercredi
-- **Gaëlle** : 
+- **Gaëlle** : Dispo tous les jours mais 3-4 jours consacrés à CP jusqu'à fin Mars (pour passer à 5 jours)
 - **Grégoire** : disponible tous les jours (mais ~2-3 jours par semaine de travail effectif)
 - **Hubert** : 
 - **Manu** : lundi matin (et des fois lundi aprem), mardi aprem, mercredi matin (et des fois mercredi aprem), vendredi aprem
