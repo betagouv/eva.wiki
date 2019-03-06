@@ -1,10 +1,11 @@
 - [Webmail beta.gouv.fr](https://mail.ovh.net/roundcube/)
 - [Wiki](https://github.com/betagouv/competences-cles/wiki)
+- [GitHub Project (kanban)](https://github.com/orgs/betagouv/projects/2)
 - [Slack](https://competences-pro.slack.com)
 - [Wunderlist](https://www.wunderlist.com/)
 - [Pilat](https://www.pilat.co/competences-cles/)
 - [appear.in](https://appear.in/competences-pro)
-- [Google Drive]()
+- [Google Drive](https://drive.google.com/drive/u/0/folders/1iGGPloXdosI3UNUJBH6AZdTZ6YT7GnN2)
 - Dépôts Git
   - [Client](https://github.com/betagouv/competences-pro)
   - [Serveur](https://github.com/betagouv/competences-pro-serveur)
