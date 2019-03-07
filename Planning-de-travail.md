@@ -6,5 +6,5 @@
 - **Hubert** : 
 - **Manu** : lundi matin (et des fois lundi aprem), mardi aprem, mercredi matin (et des fois mercredi aprem), vendredi aprem
 - **Matthieu** : 
-- **Stéphane** : 
+- **Stéphane** : au moins : lundi matin + début d'aprèm, mercredi matin, vendredi matin
 - **Thibaut** : 
