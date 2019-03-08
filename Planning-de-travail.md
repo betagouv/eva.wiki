@@ -5,6 +5,6 @@
 - **Grégoire** : disponible tous les jours (mais ~2-3 jours par semaine de travail effectif)
 - **Hubert** : Disponible tous les jours
 - **Manu** : lundi matin (et des fois lundi aprem), mardi aprem, mercredi matin (et des fois mercredi aprem), vendredi aprem
-- **Matthieu** : 
+- **Matthieu** : Tout les vendredi, mais je peux m'adapter les autres jours si besoin
 - **Stéphane** : au minimum lundi matin + début d'aprèm, mercredi matin, vendredi matin
 - **Thibaut** : 
