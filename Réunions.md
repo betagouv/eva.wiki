@@ -4,4 +4,4 @@
 
 ### Comptes-rendus des rétrospectives
 
-- [[mercredi 20 mars|20190320-retro.md]]
+- [[mercredi 20 mars|20190320-retro]]
