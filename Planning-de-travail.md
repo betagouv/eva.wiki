@@ -1,6 +1,6 @@
 - **Clément** : Lundi toute la journée et les mardi/mercredi/vendredi matin.
 - **Étienne** : Lundi (pas toujours toute la journée), mercredi matin et vendredi.
-- **François** : Lundi et Mercredi
+- **François** : Lundi, Mardi, Mercredi et Vendredi
 - **Gaëlle** : Dispo tous les jours mais 3-4 jours consacrés à CP jusqu'à fin Mars (pour passer à 5 jours)
 - **Grégoire** : disponible tous les jours (mais ~2-3 jours par semaine de travail effectif)
 - **Hubert** : Disponible tous les jours
