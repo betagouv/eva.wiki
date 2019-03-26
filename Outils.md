@@ -4,7 +4,9 @@
 - [Slack](https://competences-pro.slack.com)
 - [Wunderlist](https://www.wunderlist.com/)
 - [Pilat](https://www.pilat.co/competences-cles/)
-- [appear.in](https://appear.in/competences-pro)
+- appear.in
+  - [Salle 1 (competences-pro)](https://appear.in/competences-pro)
+  - [Salle 2 (competences_pro)](https://appear.in/competences_pro)
 - [Google Drive](https://drive.google.com/drive/u/0/folders/1iGGPloXdosI3UNUJBH6AZdTZ6YT7GnN2)
 - Dépôts Git
   - [Client](https://github.com/betagouv/competences-pro)
