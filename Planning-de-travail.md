@@ -1,3 +1,17 @@
+Qui          | Lundi | Mardi | Mercredi | Jeudi | Vendredi
+ -------------|-------|-------|----------|-------|----------
+ **Clément**  | X     | AM    | AM       |       | A
+ **Étienne**  | X     |       | AM       |       | A
+ **François** | X     | X     | X        |       | X
+ **Gaëlle**   | X     | X     | X        | X     | X
+ **Grégoire** | disponible tous les jours (mais ~2-3jours par semaine de travail effectif)
+ **Hubert**   | X     | X     | X        | X     | X
+ **Manu**     | AM    | PM    | AM       |       | PM
+ **Matthieu** |       |       |          |       | X
+ **Stéphane** | AM+   |       | AM       |       | AM
+ **Thibaut**  |       |       |          |       | X
+
+
 - **Clément** : Lundi toute la journée et les mardi/mercredi/vendredi matin.
 - **Étienne** : Lundi (pas toujours toute la journée), mercredi matin et vendredi.
 - **François** : Lundi, Mardi, Mercredi et Vendredi
@@ -7,4 +21,4 @@
 - **Manu** : lundi matin (et des fois lundi aprem), mardi aprem, mercredi matin (et des fois mercredi aprem), vendredi aprem
 - **Matthieu** : Tout les vendredi, mais je peux m'adapter les autres jours si besoin
 - **Stéphane** : au minimum lundi matin + début d'aprèm, mercredi matin, vendredi matin
-- **Thibaut** : 
+- **Thibaut** :
