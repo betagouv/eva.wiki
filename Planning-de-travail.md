@@ -5,7 +5,7 @@ Qui          | Lundi | Mardi | Mercredi | Jeudi | Vendredi
  **François** | X     | X     | X        |       | X
  **Gaëlle**   | X     | X     | X        | X     | X
  **Grégoire** | disponible tous les jours (mais ~2-3jours par semaine de travail effectif)
- **Hubert**   | X     | X     | X        | X     | X
+ **Hubert**   | X     | X     | X        | ~~X~~ | X
  **Manu**     | AM    | PM    | AM       |       | PM
  **Matthieu** |       |       |          |       | X
  **Stéphane** | AM+   |       | AM       |       | AM
