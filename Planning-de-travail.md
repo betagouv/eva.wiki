@@ -1,7 +1,7 @@
 Qui          | Lundi | Mardi | Mercredi | Jeudi | Vendredi
  -------------|-------|-------|----------|-------|----------
- **Clément**  | X     | AM    | AM       |       | A
- **Étienne**  | X     |       | AM       |       | A
+ **Clément**  | X     | AM    | AM       |       | AM
+ **Étienne**  | X     |       | AM       |       | AM
  **François** | X     | X     | X        |       | X
  **Gaëlle**   | X     | X     | X        | X     | X
  **Grégoire** | disponible tous les jours (mais ~2-3jours par semaine de travail effectif)
