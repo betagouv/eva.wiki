@@ -1,6 +1,6 @@
 Qui          | Lundi | Mardi | Mercredi | Jeudi | Vendredi
  -------------|-------|-------|----------|-------|----------
- **Clément**  | X     | AM    | AM       |       | AM
+ **Clément**  | AM+   | AM    | X        |       | AM
  **Étienne**  | X     |       | AM       |       | X
  **François** | X     | X     | X        |       | X
  **Gaëlle**   | X     | X     | X        | X     | X
@@ -11,7 +11,7 @@ Qui          | Lundi | Mardi | Mercredi | Jeudi | Vendredi
  **Thibaut**  |       |       |          |       | X
 
 
-- **Clément** : Lundi toute la journée et les mardi/mercredi/vendredi matin.
+- **Clément** : Mercredi toute la journée et les lundi/mardi/vendredi matin.
 - **Étienne** : Lundi (pas toujours toute la journée), mercredi matin et vendredi.
 - **François** : Lundi, Mardi, Mercredi et Vendredi
 - **Gaëlle** : Dispo tous les jours mais 3-4 jours consacrés à CP jusqu'à fin Mars (pour passer à 5 jours)
