@@ -8,6 +8,7 @@
  **Stéphane** | AM+   |       | AM       |       | AM
  **Laurène**  |       | AM    | X        |       | 
  **Alexis**   |       | PM    | X        |       | 
- ****         |       |       |          |       | 
+ **Lauren**       PM  |   X    |    X   |     PM
+     |       | 
  ****         |       |       |          |       | 
 
