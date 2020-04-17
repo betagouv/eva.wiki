@@ -7,7 +7,7 @@
  **Gaëlle**   | X     | X     | X        |       | 
  **Matthieu** |       |       |          |       | X
  **Stéphane** | AM+   |       | AM       |       | AM
- **Laurène**  |       |   X   | X        |       | 
+ **Laurène**  | PM    |   X   | X        |       | 
  **Alexis**   |       |       | X        |       | 
  **Lauren**   |   PM  | X     | X        | PM    |
  **Benjamin** | X     | X     | AM       |       | 
