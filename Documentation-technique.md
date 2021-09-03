@@ -1,1 +1,1 @@
-![Modèle objet de la situation Bienvenue fait le 3 septembre 2021](https://drive.google.com/drive/u/1/folders/1-Lp6R5qiSnpIW7iJo-dtc7XmqaIX1PFP)
+Répertoire contenant quelques modèles : [répertoire de documentation technique](https://drive.google.com/drive/u/1/folders/1-Lp6R5qiSnpIW7iJo-dtc7XmqaIX1PFP)
